@@ -190,7 +190,9 @@ Use this as a qualitative compass, not as a score to maximize at any cost.
 ---
 
 **🔬 Future Research: Weight-Level Fine-Tuning and Advanced AI Alignment:** To investigate whether selected WP-1943 principles can be incorporated into model behavior through supervised fine-tuning (SFT) and direct preference optimization (DPO), see the Weight-Level Alignment Specification and the starter preference dataset.
-**[Weight-Level Alignment Specification](https://github.com/StellaRoberto/Universal-Ethical-Alignment-Protocol-WP1943/issues/12)** and the  **[starter preference dataset](https://github.com/StellaRoberto/Universal-Ethical-Alignment-Protocol-WP1943/issues/13)**.
+**[Weight-Level Alignment Specification](https://github.com/StellaRoberto/Universal-Ethical-Alignment-Protocol-WP1943/issues/12)**
+and the  
+**[Starter preference dataset](https://github.com/StellaRoberto/Universal-Ethical-Alignment-Protocol-WP1943/issues/13)**.
 
 ---
 
