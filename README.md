@@ -22,7 +22,7 @@ The **Simone Weil - CODE** project combines philosophy and programming. Follow t
 
 As Large Language Models (LLMs) and autonomous agents integrate into the foundations of human society, AI alignment faces a deep question. Many dominant approaches rely on utilitarian calculus, reinforcement learning from human feedback (RLHF) and safety guardrails. Critics argue that these methods treat ethics mainly as a regulatory boundary or a filter, leaving the efficiency and capital-driven logic of the systems themselves largely untouched.
 
-This concern is not only technical. In his encyclical *Magnifica Humanitas* (signed 15 May 2026), Pope Leo XIV denounces the "technocratic paradigm" and calls to **"disarm" artificial intelligence** (the term he says is dear to him, in n. 110): to free it from logics of domination, exclusion and competition, and to prevent it from reducing persons to data or resources.
+This concern is not only technical. In his encyclical Magnifica Humanitas, Pope Leo XIV criticizes the technocratic paradigm (§§92–95) and calls to "disarm" artificial intelligence (§110). This appeal addresses armed competition in military, economic and cognitive forms, the equation of technical power with a right to govern, and monopolistic control. WP-1943 draws inspiration from this appeal: "logical disarmament" is the project's own term for its proposed prompt-based contribution.
 
 This project proposes one practical, modest contribution to that discussion: a text-based framework that anchors an AI system's behavior in an unconditional commitment to human needs. Its source is a blueprint written in 1943 by the French philosopher **Simone Weil**.
 
