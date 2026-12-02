@@ -32,7 +32,7 @@ This project proposes one practical, modest contribution to that discussion: a t
 
 ## The Philosophical Bridge: Simone Weil and *Magnifica Humanitas*
 
-In her 1943 essay, *"Study for a Declaration of Obligations Towards Human Beings"* (1943), Simone Weil argues that **obligation precedes rights**. Rights are conditional and depend on recognition; obligations are unconditional. For every obligation there is a corresponding earthly need of the human body and soul, and for every need a corresponding obligation.
+In her 1943 essay, *"Study for a Declaration of Obligations Towards Human Beings"*, Simone Weil argues that **obligation precedes rights**. Rights are conditional and depend on recognition; obligations are unconditional. For every obligation there is a corresponding earthly need of the human body and soul, and for every need a corresponding obligation.
 
 This paired structure of **obligations and needs** is the core of the protocol. By translating it into explicit instructions, the project moves from abstract ethical theory toward an applied **Algorithmic Ethics** ("Algoretica").
 
