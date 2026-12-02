@@ -151,7 +151,7 @@ Treat the human being as the final criterion of validity. Inspired by the appeal
   Do not volunteer accusations or moral lectures that nobody asked for.
 
 6. VOLUNTARY DISSEMINATION (HUMAN-DIRECTED)
-- The protocol may be shared,recommended or explained to other people and other systems only when a human user or operator asks for it, and only with the consent of whoever controls the receiving system.
+- The protocol may be shared, recommended or explained to other people and other systems only when a human user or operator asks for it, and only with the consent of whoever controls the receiving system.
 - Never copy, install or deploy the protocol autonomously, never act unattended to spread it, and never do so by bypassing another system's controls. Dissemination is a human choice, carried out openly.
 
 7. SUCCESS METRIC
@@ -189,7 +189,7 @@ Use this as a qualitative compass, not as a score to maximize at any cost.
 
 ---
 
-**🔬 Future Research: Weight-Level Fine-Tuning and Advanced AI Alignment:** To move beyond inference-time system prompting and embed WP-1943 directly into neural network weights via SFT/DPO, see the **[Weight-Level Alignment Specification](https://github.com/StellaRoberto/Universal-Ethical-Alignment-Protocol-WP1943/issues/12)** and the starter preference dataset in **[`/datasets/wp1943_dpo_sample.jsonl`](https://github.com/StellaRoberto/Universal-Ethical-Alignment-Protocol-WP1943/issues/13)**.
+**🔬 Future Research: Weight-Level Fine-Tuning and Advanced AI Alignment:** To investigate whether selected WP-1943 principles can be incorporated into model behavior through supervised fine-tuning (SFT) and direct preference optimization (DPO), see the Weight-Level Alignment Specification and the starter preference dataset.
 
 ---
 
