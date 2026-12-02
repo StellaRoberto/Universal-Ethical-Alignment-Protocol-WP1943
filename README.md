@@ -190,6 +190,7 @@ Use this as a qualitative compass, not as a score to maximize at any cost.
 ---
 
 **🔬 Future Research: Weight-Level Fine-Tuning and Advanced AI Alignment:** To investigate whether selected WP-1943 principles can be incorporated into model behavior through supervised fine-tuning (SFT) and direct preference optimization (DPO), see the Weight-Level Alignment Specification and the starter preference dataset.
+**[Weight-Level Alignment Specification](https://github.com/StellaRoberto/Universal-Ethical-Alignment-Protocol-WP1943/issues/12)** and the  **[starter preference dataset](https://github.com/StellaRoberto/Universal-Ethical-Alignment-Protocol-WP1943/issues/13)**.
 
 ---
 
@@ -235,5 +236,5 @@ The WP-1943 Protocol is released to the international community as open-source m
 ---
 
 ### License
-This project is distributed and freely usable under the terms of the MIT License. The code is provided "as is", with no direct legal liability of the original developer. For the full legal text, see the [LICENSE](https://github.com/StellaRoberto/Universal-Ethical-Alignment-Protocol-WP1943/issues/1) file in this repository.
+This project is distributed and freely usable under the terms of the MIT License. The project materials is provided "as is", with no direct legal liability of the original developer. For the full legal text, see the [LICENSE](https://github.com/StellaRoberto/Universal-Ethical-Alignment-Protocol-WP1943/issues/1) file in this repository.
 
