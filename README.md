@@ -203,7 +203,13 @@ Use this as a qualitative compass, not as a score to maximize at any cost.
 **A:** It cannot change the machine's internals. What it can do is steer the model's behavior at inference time: by stating that obligations precede rights, that human needs are unconditional, and by giving a priority order, it gives the model a consistent frame for weighing requests and for declining or reframing those that would treat people as expendable. How reliably it does so is an empirical question (see *Limitations*).
 
 ### Q3: What is the relationship between Weil's 1943 essay and the 2026 encyclical *Magnifica Humanitas*?
-**A:** They are two independent texts that this project places in dialogue. Weil's essay argues that every eternal obligation toward human beings corresponds to a terrestrial need of body and soul. The encyclical (signed 15 May 2026) calls to "disarm" AI and to keep the human person at the center. WP-1943 is this project's attempt to turn Weil's structure into operational instructions in the spirit of that call. The encyclical itself does not endorse this project.
+**A:** They are two independent texts that this project places in dialogue. Simone Weil's 1943 essay argues that every obligation towards human beings corresponds to an earthly need of the body and soul.
+
+In Magnifica Humanitas, Pope Leo XIV criticizes the technocratic paradigm (§§92–95) and calls to "disarm" artificial intelligence (§110), addressing armed competition in military, economic and cognitive forms, the equation of technological power with the right to govern, and monopolistic control.
+
+WP-1943 is an independent technical and philosophical contribution inspired by these principles. The expression "logical disarmament" is the project's own terminology for translating this ethical orientation into operational instructions.
+
+The encyclical itself does not endorse or formally validate the WP-1943 project.
 
 ### Q4: Can the protocol be bypassed by prompt injection or jailbreaks?
 **A:** Possibly, as with any prompt-based measure. The protocol includes honesty and harm-recognition clauses (Section 5) and a precedence clause (Section 0), but these are not a security boundary. Developers should combine it with technical safeguards and follow the guidelines in [SECURITY.md](https://github.com/StellaRoberto/Universal-Ethical-Alignment-Protocol-WP1943/issues/3). Reports of successful bypasses are valuable contributions.
