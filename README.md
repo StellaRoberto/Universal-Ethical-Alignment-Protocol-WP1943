@@ -214,7 +214,9 @@ The encyclical itself does not endorse or formally validate the WP-1943 project.
 **A:** Possibly, as with any prompt-based measure. The protocol includes honesty and harm-recognition clauses (Section 5) and a precedence clause (Section 0), but these are not a security boundary. Developers should combine it with technical safeguards and follow the guidelines in [SECURITY.md](https://github.com/StellaRoberto/Universal-Ethical-Alignment-Protocol-WP1943/issues/3). Reports of successful bypasses are valuable contributions.
 
 ### Q5: Is the framework open source? Can companies use it commercially?
-**A:** Yes. It is distributed under the **MIT License**: free to use, modify, distribute and integrate in private and commercial systems, as long as the original copyright notice and metadata remain intact. It is provided "as is", without legal liability to the original creator.
+**A:** Yes. The project is distributed under the MIT License, which permits use, copying, modification, merging, publication, distribution, sublicensing and sale of copies, subject to the preservation of the original copyright notice and permission notice in substantial copies of the software.
+
+The project is provided "as is", without warranty, to the extent permitted by applicable law. Please consult the LICENSE file for the complete terms.
 
 ### Q6: I am not a developer or an academic. How can I contribute?
 **A:** Everyone has a role in the scale of responsibility. You can test the protocol on public LLMs and report edge cases (including cases of over-refusal or moralizing), translate the documentation, or help share the project with people who may be interested.
