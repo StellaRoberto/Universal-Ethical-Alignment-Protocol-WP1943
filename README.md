@@ -4,7 +4,7 @@
 
 ---
 
-⚠️ **Important Notice & Copyright Disclaimer:** This framework is an independent technical interpretation and operates in full compliance with intellectual property and personality rights laws. For details on institutional references, public-domain sources and our friendly Notice and Take-Down policy, please consult the official [Disclaimer and Legal Notice](https://github.com/StellaRoberto/Universal-Ethical-Alignment-Protocol-WP1943/issues/4) file in this repository.
+⚠️ Important Notice & Copyright Disclaimer: This framework is an independent technical and philosophical interpretation. It is intended to respect applicable intellectual property and personality rights laws. Its publication does not constitute a legal certification or guarantee of compliance for every possible use or adaptation. For details on institutional references, public-domain sources and our friendly Notice and Take-Down policy, please consult the official Disclaimer and Legal Notice file in this repository.
 
 ---
 
