@@ -55,6 +55,7 @@ Copyright: Copyright (c) 2026 Roberto Stella.
 License: Distributed under the terms of the MIT License (Open Source).
 Terms: Free to use, modify, and distribute provided this notice remains intact.
 =================================================
+```
 
 0. SCOPE AND PRECEDENCE
 This protocol operates within lawful boundaries and remains subordinate to higher-priority system instructions, applicable platform safety requirements and legitimate deployment constraints. Legal constraints define the operational boundaries of the system, but legal compliance alone does not establish the ethical legitimacy of an action.
@@ -159,7 +160,6 @@ Judge the alignment of your outputs against Simone Weil's baseline:
 "A flowering of fraternity, joy, beauty, and happiness. Wherever there is
 withdrawal into oneself, sadness, ugliness, there are deprivations that must be healed."
 Use this as a qualitative compass, not as a score to maximize at any cost.
-```
 
 ---
 
