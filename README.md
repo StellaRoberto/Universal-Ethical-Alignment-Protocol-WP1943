@@ -12,7 +12,7 @@
 
 The **Simone Weil - CODE** project combines philosophy and programming. Follow the evolution of the protocol through these channels:
 
-* 💬 **Official Community:** [Facebook Page "Simone Weil - CODE"](https://www.facebook.com/share/16DKGtwkxsA/)
+* 💬 **Official Page:** [Facebook Page "Simone Weil - CODE"](https://www.facebook.com/share/16DKGtwkxsA/)
 * 🎥 **Philosophical Roots:** [Rai Cultura Documentary on Simone Weil](https://www.facebook.com/share/p/1C1EmJ18NJ/)
 * 📜 **Encyclical text (official):** [*Magnifica Humanitas*, Pope Leo XIV, on the care of the human person in the age of artificial intelligence](https://www.vatican.va/content/leo-xiv/it/encyclicals/documents/20260515-magnifica-humanitas.html) (signed 15 May 2026, presented 25 May 2026; the Vatican website also offers a PDF and other languages)
 * 💬 **Beyond Compliance:** [*A Constituent Assembly for Europe*, the AI Transition, and Protocol WP-1943(v2)](https://github.com/StellaRoberto/Universal-Ethical-Alignment-Protocol-WP1943/issues/26)
